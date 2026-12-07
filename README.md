@@ -2,6 +2,7 @@
 
 [![R](https://img.shields.io/badge/R-4.4.1-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24942959.svg)](https://doi.org/10.5281/zenodo.24942959)
 
 Reproducible analysis code, signature registries, session logs, supplementary tables, and figure-assembly scripts accompanying:
 
@@ -68,7 +69,7 @@ All analyses were executed in **R 4.4.1** using seeded scripts (`set.seed(42)` w
 
 ## Archival & Citation
 
-Upon release, this repository is archived on Zenodo with a persistent DOI (to be added here and in Section 5 of the manuscript upon release).
+This repository is permanently archived on Zenodo under DOI [10.5281/zenodo.24942959](https://doi.org/10.5281/zenodo.24942959) (release `v1.0.0`).
 
 ## License
 
