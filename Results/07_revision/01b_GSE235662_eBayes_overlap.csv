@@ -1,0 +1,9 @@
+"metric","n"
+"eBayes_C1_only",1493
+"eBayes_C2_only",301
+"eBayes_C1_and_C2_total",94
+"eBayes_C1_and_C2_same_dir",86
+"eBayes_C1_and_C2_opp_dir",8
+"eBayes_C3_total",2556
+"eBayes_C3_not_in_C1_or_C2",1429
+"eBayes_C5_E6E7_total",4364

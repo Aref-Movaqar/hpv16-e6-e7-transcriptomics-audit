@@ -1,0 +1,7 @@
+"dataset","platform","n_samples","lib_size_M_median_range","genes_retained"
+"GSE235662","Illumina RNA-seq",16,"12.80 (8.71-15.34)",19141
+"GSE308563","Illumina RNA-seq",18,"41.36 (27.40-49.47)",15897
+"GSE228187","Illumina RNA-seq",21,"19.11 (17.75-32.95)",17285
+"TCGA-HNSC","Illumina RNA-seq (recount3)",497,"recount3 normalised",21269
+"TCGA-CESC","Illumina RNA-seq (recount3)",294,"recount3 normalised",21826
+"GSE44001","Illumina WG-DASL v4 (GPL14951)",300,"Microarray (probe-level)",20819

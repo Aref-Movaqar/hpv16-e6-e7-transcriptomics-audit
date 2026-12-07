@@ -1,0 +1,10 @@
+"compartment","n_cells","HPV_pos_cells","HPV_pos_pct","total_HPV_UMI","pct_of_all_HPV_UMI","HPV16_E6E7_UMI","HPV18_E6E7_UMI","HPV45_UMI"
+"Epithelial_Tumour",31219,15791,50.58,103596,99.27,5938,26354,71304
+"Epithelial_Glandular",3265,1,0.03,9,0.01,0,9,0
+"Fibroblast_CAF",3021,25,0.83,55,0.05,2,35,18
+"Pericyte_SMC",2323,11,0.47,18,0.02,0,5,13
+"Endothelial",2608,27,1.04,86,0.08,19,5,62
+"Myeloid",19431,59,0.3,100,0.1,2,45,53
+"T_NK",15962,158,0.99,369,0.35,16,81,272
+"B_Plasma",3151,34,1.08,70,0.07,0,26,44
+"Mast",440,14,3.18,58,0.06,0,5,53

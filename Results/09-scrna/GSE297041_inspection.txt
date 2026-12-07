@@ -1,0 +1,148 @@
+=== GSE297041 LOCAL RDS INSPECTION === 2026-12-05 20:50:13.576937
+RDS file: GSE297041_CESC_18_scRNA_rmdoublet_0.2_cluster_ident_without_anchor.rds 
+File size on disk: 3137.8 MB (expected ~3137.8 MB) 
+Reading RDS object (may take 30-90 seconds)... 
+Object class: Seurat 
+Dimensions (genes x cells): 26456 x 81420 
+Assays: RNA, SCT | DefaultAssay: SCT 
+Layers/slots in SCT: counts, data, scale.data 
+Reductions: pca, umap 
+
+Active Idents table: 
+   
+     0    1    2    3    4    5    6    7    8    9   10   11   12   13  
+  6981 5671 5547 5359 5349 5080 4920 4611 4492 4212 3321 3265 3021 2842  
+    14   15   16   17   18   19   20   21   22   23   24  
+  2686 2608 2371 2323 1647 1265 1219  818  780  592  440  
+
+meta.data columns (15): orig.ident, nCount_RNA, nFeature_RNA, percent.mito, nCount_SCT, nFeature_SCT, SCT_snn_res.0.5, seurat_clusters, doublet_score, predicted_doublet, sampleID, sampleID_v2, category, platform, caseID 
+
+  Column [orig.ident] (1 unique): 
+    v 
+    single_cell_study  
+                81420  
+
+  Column [SCT_snn_res.0.5] (25 unique): 
+    v 
+       0    1    2    3    4    5    6    7    8    9   10   11   12   13  
+    6981 5671 5547 5359 5349 5080 4920 4611 4492 4212 3321 3265 3021 2842  
+      14   15   16   17   18   19   20   21   22   23   24  
+    2686 2608 2371 2323 1647 1265 1219  818  780  592  440  
+
+  Column [seurat_clusters] (25 unique): 
+    v 
+       0    1    2    3    4    5    6    7    8    9   10   11   12   13  
+    6981 5671 5547 5359 5349 5080 4920 4611 4492 4212 3321 3265 3021 2842  
+      14   15   16   17   18   19   20   21   22   23   24  
+    2686 2608 2371 2323 1647 1265 1219  818  780  592  440  
+
+  Column [predicted_doublet] (2 unique): 
+    v 
+    False  <NA>  
+    80936   484  
+
+  Column [sampleID] (18 unique): 
+    v 
+    TWDD_CE321_C3A1G_HPV         TWDD_CE326_1         TWDD_CE326_2  
+                    1155                 7532                 6210  
+            TWDD_CE326_3         TWDD_CE327_1    TWDD_CE330_XBc1_1  
+                    9253                 7885                 5537  
+       TWDD_CE331_XBc1_1  TWDD_CE331E2_XBc1_1  TWDD_CE331E3_XBc3_1  
+                    2752                 3392                 1868  
+     TWDD_CE332E1_XBc1_1 TWDD_CE468_XB1_1_HPV TWDD_CE468_XB2_2_HPV  
+                    7415                 2880                  150  
+    TWDD_CE468_XB3_2_HPV TWDD_CE470_XB1_1_HPV TWDD_CE470_XB2_1_HPV  
+                     334                 4635                 1591  
+    TWDD_CE470_XB3_1_HPV TWDD_CE507_XB1_1_HPV TWDD_CE574_XB1_1_HPV  
+                    7111                 4226                 7494  
+
+  Column [sampleID_v2] (18 unique): 
+    v 
+    CE321_3 CE322_1 CE322_2 CE322_3 CE323_1 CE323_2 CE323_3 CE324_1  
+       1155    2880     150     334    4635    1591    7111    4226  
+    CE325_1 CE326_1 CE326_2 CE326_3 CE327_1 CE330_1 CE331_1 CE331_2  
+       7494    7532    6210    9253    7885    5537    2752    3392  
+    CE331_3 CE332_1  
+       1868    7415  
+
+  Column [category] (3 unique): 
+    v 
+    onRT1 onRT2 preRT  
+    11343 19721 50356  
+
+  Column [platform] (1 unique): 
+    v 
+    scRNA  
+    81420  
+
+  Column [caseID] (10 unique): 
+    v 
+    CE321 CE322 CE323 CE324 CE325 CE326 CE327 CE330 CE331 CE332  
+     1155  3364 13337  4226  7494 22995  7885  5537  8012  7415  
+
+First 5 rows of meta.data: 
+                              orig.ident nCount_RNA nFeature_RNA 
+  AAACCCATCTACAGGT-1_1 single_cell_study      17190         3254 
+  AAACGAAAGCAGGCAT-1_1 single_cell_study       3826         1132 
+  AAACGAACATGCTGCG-1_1 single_cell_study      28037         4444 
+  AAACGAATCTTGGAAC-1_1 single_cell_study       2038          687 
+  AAACGCTAGACGCCAA-1_1 single_cell_study      20240         4351 
+                       percent.mito nCount_SCT nFeature_SCT 
+  AAACCCATCTACAGGT-1_1   0.03746364       5016         1631 
+  AAACGAAAGCAGGCAT-1_1   0.06612650       4153         1132 
+  AAACGAACATGCTGCG-1_1   0.02938973       5337         1565 
+  AAACGAATCTTGGAAC-1_1   0.24435721       3808          779 
+  AAACGCTAGACGCCAA-1_1   0.03448617       5052         1838 
+                       SCT_snn_res.0.5 seurat_clusters doublet_score 
+  AAACCCATCTACAGGT-1_1               3               3    0.19167905 
+  AAACGAAAGCAGGCAT-1_1               3               3    0.04022583 
+  AAACGAACATGCTGCG-1_1              17              17    0.07859079 
+  AAACGAATCTTGGAAC-1_1              17              17    0.01365188 
+  AAACGCTAGACGCCAA-1_1              12              12    0.04649446 
+                       predicted_doublet             sampleID 
+  AAACCCATCTACAGGT-1_1             False TWDD_CE321_C3A1G_HPV 
+  AAACGAAAGCAGGCAT-1_1             False TWDD_CE321_C3A1G_HPV 
+  AAACGAACATGCTGCG-1_1             False TWDD_CE321_C3A1G_HPV 
+  AAACGAATCTTGGAAC-1_1             False TWDD_CE321_C3A1G_HPV 
+  AAACGCTAGACGCCAA-1_1             False TWDD_CE321_C3A1G_HPV 
+                       sampleID_v2 category platform caseID 
+  AAACCCATCTACAGGT-1_1     CE321_3    onRT2    scRNA  CE321 
+  AAACGAAAGCAGGCAT-1_1     CE321_3    onRT2    scRNA  CE321 
+  AAACGAACATGCTGCG-1_1     CE321_3    onRT2    scRNA  CE321 
+  AAACGAATCTTGGAAC-1_1     CE321_3    onRT2    scRNA  CE321 
+  AAACGCTAGACGCCAA-1_1     CE321_3    onRT2    scRNA  CE321 
+
+--- Signature gene coverage in GSE297041 --- 
+  E6_eBayes                : 1374 / 1456 present 
+  E6oe_treat1.5            : 162 / 173 present 
+  E7_eBayes                : 363 / 378 present 
+  OnTarget_eBayes          :  52 /  53 present (missing: NMRAL2P) 
+  CAF_stroma_panel         :  21 /  21 present 
+  e7_down_ECM_core         :   7 /   7 present 
+  e7_down_PCDH_cluster     :   4 /   4 present 
+  e7_down_other            :  21 /  23 present (missing: MIR503, OR5BA1P) 
+
+Viral gene matches in rownames: RPE65, NME7, PDE6D, NME6, PDE6B, PDE6A, PDE7B, SPDYE6, CTAGE6, PDE7A, PDE6H, RNASE6, RNASE7, CPNE6, CPNE7, PDE6G, TLE6, HPV45, HPV16-E6, HPV16-E7, HPV16-E1, HPV16-E2, HPV18-E6, HPV18-E7, HPV18-E1 
+Canonical lineage markers present: EPCAM, KRT19, KRT5, CDKN2A, COL1A1, DCN, LUM, FAP, PTPRC, CD3D, CD68, CD79A, PECAM1, VWF, MKI67 
+
+--- All 18 GEO Samples in GSE297041 --- 
+   1. GSM8982138 : 321, cervix, on-RT#2 
+   2. GSM8982139 : 322, cervix, pre-RT 
+   3. GSM8982140 : 322, cervix, on-RT#1 
+   4. GSM8982141 : 322, cervix, on-RT#2 
+   5. GSM8982142 : 323, cervix, pre-RT 
+   6. GSM8982143 : 323, cervix, on-RT#1 
+   7. GSM8982144 : 323, cervix, on-RT#2 
+   8. GSM8982145 : 324, cervix, pre-RT 
+   9. GSM8982146 : 325, cervix, pre-RT 
+  10. GSM8982147 : 326, cervix, pre-RT 
+  11. GSM8982148 : 326, cervix, on-RT#1 
+  12. GSM8982149 : 326, cervix, on-RT#2 
+  13. GSM8982150 : 327, cervix, pre-RT 
+  14. GSM8982151 : 330, cervix, pre-RT 
+  15. GSM8982152 : 331, cervix, pre-RT 
+  16. GSM8982153 : 331, cervix, on-RT#1 
+  17. GSM8982154 : 331, cervix, on-RT#2 
+  18. GSM8982155 : 332, cervix, pre-RT 
+
+Done! Inspection written to: D:/medical virology/HPV-transcriptomics/hpv-reanalysis/results/09_scrna/GSE297041_inspection.txt 

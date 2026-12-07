@@ -1,0 +1,6 @@
+"contrast","n_tested","eBayes_up","eBayes_down","eBayes_total","treat1.5_up","treat1.5_down","treat1.5_total"
+"C1_E6_vs_pLXSN",19141,941,646,1587,154,43,197
+"C2_E7_vs_pLXSN",19141,359,36,395,1,0,1
+"C3_E6_vs_E7",19141,1159,1397,2556,119,125,244
+"C4_synergy",19141,0,0,0,0,0,0
+"C5_E6E7_vs_pLXSN",19141,2352,2012,4364,305,117,422

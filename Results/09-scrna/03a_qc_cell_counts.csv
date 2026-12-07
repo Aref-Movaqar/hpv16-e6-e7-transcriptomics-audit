@@ -1,0 +1,10 @@
+"compartment","unfiltered_all","strictQC_all","unfiltered_preRT","strictQC_preRT","pct_retained_all"
+"Epithelial_Tumour",31219,23953,22895,18051,76.7
+"Epithelial_Glandular",3265,1259,3259,1255,38.6
+"Fibroblast_CAF",3021,2808,2028,1866,92.9
+"Pericyte_SMC",2323,2149,1158,1047,92.5
+"Endothelial",2608,2195,2051,1708,84.2
+"Myeloid",19431,18528,4737,4312,95.4
+"T_NK",15962,15276,11761,11258,95.7
+"B_Plasma",3151,3005,2131,2022,95.4
+"Mast",440,412,336,313,93.6

@@ -1,0 +1,8 @@
+"model","primary_term","primary_p","global_chisq","global_df","global_p"
+"CESC_e7down_OS","e7_down",0.5761,2.951,4,0.5661
+"CESC_e7down_DSS","e7_down",0.2067,11.405,4,0.0224
+"CESC_e7down_OS_stroma","e7_down",0.5158,2.918,5,0.7126
+"CESC_e7down_OS_RTyes","e7_down",0.4699,2.767,4,0.5975
+"CESC_3block_OS","ECM_core",0.5802,5.216,6,0.5164
+"CESC_E7xRT_OS","E7_parent",0.8801,6.149,6,0.4067
+"GSE44001_e7down_DFS","e7_down",0.0264,7.463,3,0.0585

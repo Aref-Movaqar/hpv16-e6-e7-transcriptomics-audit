@@ -1,0 +1,5 @@
+"block","n_genes","n_dom_Epi","n_dom_Fibro_Mural_Endo","n_dom_Immune","med_epi_share","med_stroma_share","med_immune_share"
+"e7_down_ECM_core",7,0,7,0,0.8,97.4,1.7
+"e7_down_PCDH_cluster",4,3,1,0,58.2,32.1,0.7
+"e7_down_other",21,6,8,7,23.7,41.9,33.6
+"CAF_stroma_panel",21,0,21,0,1.8,95.4,1.8

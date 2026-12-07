@@ -1,0 +1,13 @@
+"signature","direction","source_dataset","source_contrast","criterion","n_genes"
+"CAF_stroma_panel","up","Literature (zero-overlap with e7_down)","A priori panel","21 canonical CAF/ECM markers",21
+"E6_eBayes","down","GSE235662","C1_E6_vs_pLXSN","limma-voom eBayes FDR < 0.05 & logFC < 0",601
+"E7_eBayes","down","GSE235662","C2_E7_vs_pLXSN","limma-voom eBayes FDR < 0.05 & logFC < 0",34
+"OnTarget_eBayes","down","GSE308563","OnTarget_WT_minus_C51S","limma-voom eBayes FDR < 0.05 & logFC < 0",9
+"E6_eBayes","up","GSE235662","C1_E6_vs_pLXSN","limma-voom eBayes FDR < 0.05 & logFC > 0",855
+"E7_eBayes","up","GSE235662","C2_E7_vs_pLXSN","limma-voom eBayes FDR < 0.05 & logFC > 0",344
+"OnTarget_eBayes","up","GSE308563","OnTarget_WT_minus_C51S","limma-voom eBayes FDR < 0.05 & logFC > 0",44
+"E6oe_treat1.5","down","GSE235662","C1_E6_vs_pLXSN","limma::treat 1.5-fold FDR < 0.05 & logFC < 0",35
+"E6oe_treat1.5","up","GSE235662","C1_E6_vs_pLXSN","limma::treat 1.5-fold FDR < 0.05 & logFC > 0",138
+"e7_down_ECM_core","down","GSE235662","C2_E7_vs_pLXSN (partition of e7_down)","Mutually exclusive gene-identity block",7
+"e7_down_other","down","GSE235662","C2_E7_vs_pLXSN (partition of e7_down)","Mutually exclusive gene-identity block",23
+"e7_down_PCDH_cluster","down","GSE235662","C2_E7_vs_pLXSN (partition of e7_down)","Mutually exclusive gene-identity block",4

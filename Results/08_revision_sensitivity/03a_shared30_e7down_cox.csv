@@ -1,0 +1,6 @@
+"cohort","analysis","n","events","HR","CI_low","CI_high","z","p"
+"TCGA-CESC","OS_all_shared30",288,68,0.652,0.503,0.844,-3.242,0.00119
+"TCGA-CESC","OS_irradiated_shared30",162,48,0.512,0.364,0.721,-3.838,0.000124
+"TCGA-CESC","OS_not_irradiated_shared30",75,14,1.117,0.644,1.937,0.395,0.693
+"GSE44001","DFS_adjusted_shared30",300,38,1.181,0.875,1.596,1.087,0.277
+"GSE44001","DFS_unadjusted_shared30",300,38,1.183,0.867,1.614,1.061,0.289

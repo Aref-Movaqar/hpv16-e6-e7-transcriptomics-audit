@@ -1,0 +1,49 @@
+## 03c_GSE228187_confound.R
+## run: 2026-11-30 02:16:16.68926
+## limma: 3.62.2  edgeR: 4.4.2
+
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 10 x64 (build 19041)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=English_United States.utf8 
+[2] LC_CTYPE=English_United States.utf8   
+[3] LC_MONETARY=English_United States.utf8
+[4] LC_NUMERIC=C                          
+[5] LC_TIME=English_United States.utf8    
+
+time zone: Asia/Tehran
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods  
+[7] base     
+
+other attached packages:
+[1] edgeR_4.4.2  limma_3.62.2
+
+loaded via a namespace (and not attached):
+ [1] crayon_1.5.3            vctrs_0.7.3            
+ [3] httr_1.4.9              cli_3.6.6              
+ [5] rlang_1.2.0             otel_0.3.0             
+ [7] DBI_1.3.0               UCSC.utils_1.2.0       
+ [9] png_0.1-9               jsonlite_2.0.0         
+[11] bit_4.6.0               statmod_1.5.1          
+[13] S4Vectors_0.44.0        Biostrings_2.74.1      
+[15] org.Hs.eg.db_3.20.0     stats4_4.4.1           
+[17] KEGGREST_1.46.0         locfit_1.5-9.12        
+[19] Biobase_2.66.0          grid_4.4.1             
+[21] fastmap_1.2.0           GenomeInfoDb_1.42.3    
+[23] IRanges_2.40.1          memoise_2.0.1          
+[25] compiler_4.4.1          RSQLite_2.4.6          
+[27] blob_1.3.0              pkgconfig_2.0.3        
+[29] XVector_0.46.0          rstudioapi_0.19.0      
+[31] lattice_0.22-6          R6_2.6.1               
+[33] GenomeInfoDbData_1.2.13 AnnotationDbi_1.68.0   
+[35] tools_4.4.1             bit64_4.8.0            
+[37] zlibbioc_1.52.0         BiocGenerics_0.52.0    
+[39] cachem_1.1.0           

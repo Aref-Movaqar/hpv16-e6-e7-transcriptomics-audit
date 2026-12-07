@@ -1,0 +1,115 @@
+=== 08 REVISION SENSITIVITY ANALYSES === 2026-12-05 16:44:00.177217
+
+================ LOADING CACHED TCGA-CESC EXPRESSION ================ 
+Loaded TCGA-CESC expression matrix: 21757 genes x 294 patients 
+Verification vs frozen scores: r(E7_parent) = 0.99999, r(e7_down) = 0.99999 
+
+================ 1. 10,000-DRAW MONTE CARLO MATCHED-NULL ================ 
+
+--- 1. 10,000-draw Monte Carlo matched-null results (TCGA-CESC OS) --- 
+               analysis n_patients events observed_z n_draws_valid 
+ CESC_OS_E7_base4_stage        288     68    -3.4294         10000 
+  CESC_OS_E7_irradiated        162     48    -3.9811         10000 
+     CESC_OS_e7down_all        288     68    -3.2272         10000 
+ null_mean null_sd n_more_extreme mc_empirical_p 
+    0.0843  0.9377              1      2.000e-04 
+    0.1189  0.8947              0      9.999e-05 
+   -0.2346  1.3305            135      1.360e-02 
+
+================ 2. SINGSCORE WEIGHTING SENSITIVITY ================ 
+
+--- 2. singscore weighting sensitivity (TCGA-CESC OS) --- 
+                 stratum          scoring_method n_genes_up 
+      All_patients_base4 E7_unweighted_singscore        322 
+      All_patients_base4         E7_UpScore_only        322 
+      All_patients_base4       E7_DownScore_only          0 
+      All_patients_base4        E7_size_weighted        322 
+      All_patients_base4     E7_pooled_mean_rank        322 
+ Irradiated_binary_stage E7_unweighted_singscore        322 
+ Irradiated_binary_stage         E7_UpScore_only        322 
+ Irradiated_binary_stage       E7_DownScore_only          0 
+ Irradiated_binary_stage        E7_size_weighted        322 
+ Irradiated_binary_stage     E7_pooled_mean_rank        322 
+ n_genes_down   n events    HR CI_low CI_high      z        p 
+           31 288     68 0.630  0.484   0.821 -3.429 6.05e-04 
+            0 288     68 0.806  0.640   1.014 -1.842 6.54e-02 
+           31 288     68 0.656  0.502   0.857 -3.088 2.01e-03 
+           31 288     68 0.766  0.609   0.964 -2.273 2.31e-02 
+           31 288     68 0.766  0.609   0.963 -2.278 2.27e-02 
+           31 162     48 0.499  0.354   0.703 -3.981 6.86e-05 
+            0 162     48 0.821  0.641   1.052 -1.559 1.19e-01 
+           31 162     48 0.511  0.363   0.720 -3.845 1.20e-04 
+           31 162     48 0.767  0.598   0.983 -2.093 3.64e-02 
+           31 162     48 0.766  0.597   0.982 -2.099 3.58e-02 
+
+================ 3. 30-GENE SHARED e7_down SENSITIVITY ================ 
+GSE44001 verification: 20818 genes x 300 patients; r(e7_down) = 1.00000 
+e7_down coverage: CESC = 31, GSE44001 = 31, Shared = 30 
+  Only in CESC:     NEAT1 
+  Only in GSE44001: MIR503 
+Correlation 30-gene vs 31-gene: CESC r = 0.99982, GSE44001 r = 0.98823 
+
+--- 3a. Shared 30-gene e7_down Cox models --- 
+    cohort                   analysis   n events    HR CI_low CI_high 
+ TCGA-CESC            OS_all_shared30 288     68 0.652  0.503   0.844 
+ TCGA-CESC     OS_irradiated_shared30 162     48 0.512  0.364   0.721 
+ TCGA-CESC OS_not_irradiated_shared30  75     14 1.117  0.644   1.937 
+  GSE44001      DFS_adjusted_shared30 300     38 1.181  0.875   1.596 
+  GSE44001    DFS_unadjusted_shared30 300     38 1.183  0.867   1.614 
+      z        p 
+ -3.242 0.001190 
+ -3.838 0.000124 
+  0.395 0.693000 
+  1.087 0.277000 
+  1.061 0.289000 
+
+--- 3b. Shared 30-gene heterogeneity (GSE44001 vs TCGA-CESC) --- 
+               cesc_stratum cesc_HR gse44001_HR het_z    het_p 
+            OS_all_shared30   0.652       1.181 2.939 0.003290 
+     OS_irradiated_shared30   0.512       1.181 3.600 0.000319 
+ OS_not_irradiated_shared30   1.117       1.181 0.174 0.861000 
+
+================ 4. GSE235662 DONOR CONSISTENCY & C4 POWER ================ 
+
+--- 4a. Per-donor paired logFC (E6-pLXSN and E7-pLXSN) for canonical markers --- 
+   gene E6_rep1 E6_rep2 E6_rep3 E6_rep4 E7_rep1 E7_rep2 E7_rep3 
+   MDM2   -1.25   -0.94   -1.15   -1.20    0.04    0.58    0.16 
+ NOTCH1   -2.06   -1.06   -1.15   -1.27   -0.21   -0.04   -0.28 
+ CDKN1A   -0.38   -0.31   -0.34   -0.80   -0.22   -0.04   -0.12 
+   BTG2   -0.99   -0.35   -0.71   -0.57   -0.49   -0.18   -0.21 
+    FAS   -0.87   -0.35   -0.67   -0.62    0.11    0.20    0.07 
+   E2F1    1.63    0.04   -0.14    1.64    4.48    2.71    2.17 
+   RBL1    0.82    0.03    0.02    0.46    3.49    2.39    1.77 
+   MCM2    0.56    0.23    0.28    1.05    2.47    1.79    1.59 
+  CCNE1    0.27   -0.49   -0.49    0.15    1.40    1.07    0.74 
+   CDK2    0.06   -0.29   -0.37    0.38    1.33    0.85    0.54 
+ E7_rep4 
+   -0.16 
+   -0.33 
+   -0.51 
+   -0.21 
+   -0.52 
+    3.12 
+    1.80 
+    1.36 
+    1.00 
+    0.89 
+
+--- 4b. GSE235662 moderated SE, 95% CI half-width, and 80%-power MDE across contrasts --- 
+         contrast df_total_median median_SE_logFC IQR_SE_logFC 
+   C1_E6_vs_pLXSN            13.3           0.189  0.117-0.327 
+   C2_E7_vs_pLXSN            13.3           0.190  0.118-0.328 
+       C4_synergy            13.3           0.265  0.165-0.457 
+ C5_E6E7_vs_pLXSN            13.3           0.189  0.117-0.326 
+ median_95CI_halfwidth MDE80_nominal_p05_logFC 
+                 0.408                   0.573 
+                 0.410                   0.576 
+                 0.572                   0.803 
+                 0.407                   0.571 
+ MDE80_genomewide_1e4_logFC 
+                      1.201 
+                      1.207 
+                      1.682 
+                      1.196 
+
+Done! Summary written to: D:/medical virology/HPV-transcriptomics/hpv-reanalysis/results/08_revision_sensitivity/08_sensitivity_summary.txt 

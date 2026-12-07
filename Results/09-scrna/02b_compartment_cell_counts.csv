@@ -1,0 +1,10 @@
+"compartment","Freq.onRT1","Freq.onRT2","Freq.preRT","Total","Pct"
+"Epithelial_Tumour",2675,5649,22895,31219,38.34
+"Epithelial_Glandular",1,5,3259,3265,4.01
+"Fibroblast_CAF",116,877,2028,3021,3.71
+"Pericyte_SMC",107,1058,1158,2323,2.85
+"Endothelial",57,500,2051,2608,3.2
+"Myeloid",6979,7715,4737,19431,23.87
+"T_NK",1001,3200,11761,15962,19.6
+"B_Plasma",377,643,2131,3151,3.87
+"Mast",30,74,336,440,0.54

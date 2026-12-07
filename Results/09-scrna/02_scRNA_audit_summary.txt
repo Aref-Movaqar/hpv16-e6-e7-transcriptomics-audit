@@ -1,0 +1,265 @@
+=== GSE297041 SINGLE-CELL & PSEUDOBULK AUDIT === 2026-12-05 21:37:30.582305
+Loading GSE297041 RDS... 
+Extracted RNA counts: 33751 genes x 81420 cells 
+
+================ 1. DIAGNOSTIC CLUSTER VERIFICATION ================ 
+
+--- Extended diagnostic markers for key & ambiguous clusters --- 
+ cluster n_cells med_nFeat med_mito top_patient CSF3R FCGR3B S100A8 HLA-DRA CD3E MUC5B PAX8 TP63 EPCAM KRT5 CDKN2A COL1A1  DCN  LUM HPV45 
+       1    5671       575      1.8  CE326(38%)  2.74   2.94   5.56    0.51 0.02  0.01 0.00 0.00  0.04 0.02   0.10   0.02 0.02 0.01  0.00 
+       4    5349      2555      8.5  CE330(69%)  0.01   0.00   3.91    0.83 0.01  0.00 0.02 0.68  0.26 3.16   0.82   0.04 1.04 1.19  1.24 
+       6    4920      4235      4.0  CE325(99%)  0.00   0.01   1.37    0.35 0.01  0.00 0.00 0.86  0.32 3.80   1.60   0.03 0.01 0.01  0.98 
+       7    4611      2547      9.3 CE326(100%)  0.00   0.00   4.20    0.03 0.00  0.00 0.00 0.38  0.46 3.17   1.04   0.11 0.00 0.00  0.00 
+       8    4492      3550      6.7  CE323(87%)  0.02   0.01   1.24    0.66 0.01  0.16 0.02 0.07  0.63 1.89   1.15   0.06 0.01 0.01  0.00 
+       9    4212      3108      9.2  CE323(96%)  0.01   0.01   0.50    0.30 0.00  0.00 0.01 0.19  0.39 2.33   1.13   0.05 0.00 0.01  0.00 
+      10    3321       558      1.9  CE326(78%)  1.52   1.00   3.87    0.70 0.04  0.00 0.00 0.00  0.02 0.01   0.06   0.03 0.03 0.02  0.00 
+      11    3265      1989     26.9 CE324(100%)  0.01   0.00   0.06    0.06 0.00  0.00 1.67 0.00  2.49 0.01   0.02   0.08 0.01 0.01  0.00 
+      12    3021      2302      5.6  CE327(32%)  0.06   0.03   0.50    0.26 0.03  0.00 0.01 0.01  0.02 0.13   0.05   3.93 3.47 3.40  0.00 
+      14    2686       452     73.3  CE326(48%)  0.04   0.03   1.84    0.21 0.01  0.03 0.02 0.18  0.15 0.95   0.23   0.06 0.02 0.03  0.06 
+      17    2323      1650      6.7  CE326(36%)  0.06   0.03   0.49    0.23 0.02  0.00 0.02 0.00  0.10 0.07   0.04   2.45 0.40 0.56  0.00 
+      18    1647      1983      4.8  CE326(98%)  0.12   0.08   5.10    0.20 0.01  0.00 0.01 0.09  0.29 0.92   1.42   0.05 0.01 0.01  0.00 
+      20    1219      1385      4.6  CE332(80%)  0.13   0.21   0.88    0.37 0.02  0.11 0.02 0.01  1.10 0.16   2.04   0.04 0.02 0.03  0.00 
+      21     818      2262      5.5  CE323(99%)  0.02   0.03   3.18    1.34 0.08  0.00 0.00 0.03  0.37 1.75   0.91   0.25 0.15 0.18  0.00 
+      23     592       578      2.8  CE331(46%)  0.42   0.47   1.54    0.40 0.40  0.05 0.01 0.03  0.07 0.26   0.19   0.05 0.09 0.09  0.05 
+
+--- Compartment cell counts across preRT, onRT1, onRT2 --- 
+          compartment Freq.onRT1 Freq.onRT2 Freq.preRT Total   Pct 
+    Epithelial_Tumour       2675       5649      22895 31219 38.34 
+ Epithelial_Glandular          1          5       3259  3265  4.01 
+       Fibroblast_CAF        116        877       2028  3021  3.71 
+         Pericyte_SMC        107       1058       1158  2323  2.85 
+          Endothelial         57        500       2051  2608  3.20 
+              Myeloid       6979       7715       4737 19431 23.87 
+                 T_NK       1001       3200      11761 15962 19.60 
+             B_Plasma        377        643       2131  3151  3.87 
+                 Mast         30         74        336   440  0.54 
+
+================ 2. VIRAL TRANSCRIPT COMPARTMENTALISATION ================ 
+
+--- Viral UMI distribution across cell compartments --- 
+          compartment n_cells HPV_pos_cells HPV_pos_pct total_HPV_UMI pct_of_all_HPV_UMI HPV16_E6E7_UMI HPV18_E6E7_UMI HPV45_UMI 
+    Epithelial_Tumour   31219         15791       50.58        103596              99.27           5938          26354     71304 
+ Epithelial_Glandular    3265             1        0.03             9               0.01              0              9         0 
+       Fibroblast_CAF    3021            25        0.83            55               0.05              2             35        18 
+         Pericyte_SMC    2323            11        0.47            18               0.02              0              5        13 
+          Endothelial    2608            27        1.04            86               0.08             19              5        62 
+              Myeloid   19431            59        0.30           100               0.10              2             45        53 
+                 T_NK   15962           158        0.99           369               0.35             16             81       272 
+             B_Plasma    3151            34        1.08            70               0.07              0             26        44 
+                 Mast     440            14        3.18            58               0.06              0              5        53 
+
+================ 3. GENE-LEVEL ORIGIN OF e7_down & CAF GENES ================ 
+
+--- Gene-level cellular origin in pre-RT primary tumours (n = 50,356 cells) --- 
+                block      gene        dominant_comp top1_mean          second_comp top2_mean epi_share_pct stroma_vasc_share_pct immune_share_pct 
+     e7_down_ECM_core    CCDC80       Fibroblast_CAF     1.797         Pericyte_SMC     1.073           6.8                  91.5              1.6 
+     e7_down_ECM_core    COL1A2       Fibroblast_CAF     3.996         Pericyte_SMC     3.100           0.8                  97.4              1.7 
+     e7_down_ECM_core    COL3A1       Fibroblast_CAF     4.057         Pericyte_SMC     3.258           0.8                  97.4              1.8 
+     e7_down_ECM_core    COL6A3       Fibroblast_CAF     2.801         Pericyte_SMC     1.530           0.3                  98.7              1.1 
+     e7_down_ECM_core     HSPG2          Endothelial     2.226 Epithelial_Glandular     0.748          24.0                  70.7              5.3 
+     e7_down_ECM_core    PDGFRB         Pericyte_SMC     1.701       Fibroblast_CAF     1.436           0.2                  98.4              1.4 
+     e7_down_ECM_core       TNC       Fibroblast_CAF     0.541         Pericyte_SMC     0.338          13.8                  83.3              2.9 
+ e7_down_PCDH_cluster   PCDHA11 Epithelial_Glandular     0.009         Pericyte_SMC     0.001          88.3                  11.7              0.0 
+ e7_down_PCDH_cluster   PCDHA12 Epithelial_Glandular     0.090       Fibroblast_CAF     0.002          96.1                   3.3              0.5 
+ e7_down_PCDH_cluster   PCDHB13          Endothelial     0.036       Fibroblast_CAF     0.012           5.8                  93.4              0.9 
+ e7_down_PCDH_cluster   PCDHGB5 Epithelial_Glandular     0.007          Endothelial     0.006          28.2                  52.5             19.3 
+        e7_down_other   ARL6IP5                 T_NK     1.220                 Mast     1.119          11.1                  33.7             55.1 
+        e7_down_other     ASPDH Epithelial_Glandular     0.000                 T_NK     0.000          46.9                   0.0             53.1 
+        e7_down_other      CDH1 Epithelial_Glandular     0.941    Epithelial_Tumour     0.493          89.6                   4.1              6.3 
+        e7_down_other       DST    Epithelial_Tumour     1.051       Fibroblast_CAF     0.897          30.8                  61.5              7.7 
+        e7_down_other GABARAPL1                 T_NK     0.294              Myeloid     0.272          15.6                  39.1             45.3 
+        e7_down_other     HUWE1          Endothelial     0.450    Epithelial_Tumour     0.397          27.8                  44.0             28.2 
+        e7_down_other    IFNGR1              Myeloid     0.588       Fibroblast_CAF     0.409          12.3                  41.8             46.0 
+        e7_down_other     IGF2R              Myeloid     0.350          Endothelial     0.313          23.7                  42.7             33.6 
+        e7_down_other     ITGAV Epithelial_Glandular     1.044       Fibroblast_CAF     0.663          39.7                  49.5             10.7 
+        e7_down_other     KDM5B    Epithelial_Tumour     0.396       Fibroblast_CAF     0.387          34.1                  40.0             25.9 
+        e7_down_other KIDINS220          Endothelial     0.438       Fibroblast_CAF     0.399          23.7                  45.2             31.1 
+        e7_down_other     NEAT1              Myeloid     4.284                 Mast     3.084          23.4                  30.9             45.7 
+        e7_down_other   PIK3IP1                 T_NK     0.375             B_Plasma     0.100          19.1                  23.2             57.7 
+        e7_down_other     RPS23                 Mast     3.422                 T_NK     3.280          22.0                  35.4             42.6 
+        e7_down_other    SEMA3C       Fibroblast_CAF     0.318    Epithelial_Tumour     0.204          43.6                  46.8              9.7 
+        e7_down_other   SLC39A6 Epithelial_Glandular     0.334       Fibroblast_CAF     0.319          35.9                  41.1             23.0 
+        e7_down_other    TMEM59       Fibroblast_CAF     1.369         Pericyte_SMC     1.139          16.0                  46.3             37.7 
+        e7_down_other    ZFYVE1          Endothelial     0.082       Fibroblast_CAF     0.066          21.7                  50.2             28.2 
+        e7_down_other    ZNF528          Endothelial     0.093                 T_NK     0.044           7.6                  56.8             35.6 
+        e7_down_other    ZNF613          Endothelial     0.022 Epithelial_Glandular     0.017          27.5                  42.1             30.3 
+        e7_down_other    ZNF773          Endothelial     0.022                 T_NK     0.017          15.3                  41.9             42.8 
+     CAF_stroma_panel     ACTA2         Pericyte_SMC     2.025       Fibroblast_CAF     0.351           1.0                  94.0              5.0 
+     CAF_stroma_panel     CALD1         Pericyte_SMC     3.468       Fibroblast_CAF     2.863          12.8                  85.5              1.6 
+     CAF_stroma_panel   COL11A1       Fibroblast_CAF     0.063         Pericyte_SMC     0.031           1.4                  97.9              0.7 
+     CAF_stroma_panel    COL1A1       Fibroblast_CAF     3.894         Pericyte_SMC     3.062           1.8                  96.4              1.8 
+     CAF_stroma_panel    COL5A1       Fibroblast_CAF     1.403         Pericyte_SMC     0.971           1.8                  97.0              1.2 
+     CAF_stroma_panel       DCN       Fibroblast_CAF     3.208         Pericyte_SMC     0.514           6.2                  91.6              2.2 
+     CAF_stroma_panel       FAP       Fibroblast_CAF     0.900          Endothelial     0.182           0.6                  97.4              2.0 
+     CAF_stroma_panel     FBLN1       Fibroblast_CAF     2.049 Epithelial_Glandular     1.385          38.9                  59.6              1.5 
+     CAF_stroma_panel       FN1         Pericyte_SMC     1.516       Fibroblast_CAF     1.235           2.3                  92.8              4.9 
+     CAF_stroma_panel     INHBA       Fibroblast_CAF     0.792              Myeloid     0.283          10.1                  69.4             20.4 
+     CAF_stroma_panel       LUM       Fibroblast_CAF     3.452         Pericyte_SMC     0.883           6.0                  90.1              3.9 
+     CAF_stroma_panel      MMP2       Fibroblast_CAF     1.956          Endothelial     0.652           3.1                  95.4              1.5 
+     CAF_stroma_panel      MYL9         Pericyte_SMC     2.472       Fibroblast_CAF     1.325           3.4                  94.6              2.1 
+     CAF_stroma_panel    PDGFRA       Fibroblast_CAF     1.184          Endothelial     0.020           0.1                  99.3              0.5 
+     CAF_stroma_panel     POSTN         Pericyte_SMC     0.638       Fibroblast_CAF     0.617           0.2                  99.3              0.5 
+     CAF_stroma_panel     SPARC         Pericyte_SMC     2.995       Fibroblast_CAF     2.798           0.9                  97.2              1.9 
+     CAF_stroma_panel     SULF1       Fibroblast_CAF     0.768         Pericyte_SMC     0.594           0.5                  98.3              1.2 
+     CAF_stroma_panel     TAGLN         Pericyte_SMC     2.386       Fibroblast_CAF     0.841           7.0                  89.9              3.1 
+     CAF_stroma_panel     THBS2       Fibroblast_CAF     1.030         Pericyte_SMC     0.357           0.4                  98.9              0.7 
+     CAF_stroma_panel      THY1         Pericyte_SMC     1.740       Fibroblast_CAF     1.430           0.3                  99.2              0.6 
+     CAF_stroma_panel      VCAN       Fibroblast_CAF     1.871 Epithelial_Glandular     1.013          24.2                  62.4             13.3 
+
+--- Block-level summary of cellular origin (pre-RT) --- 
+                block n_genes n_dom_Epi n_dom_Fibro_Mural_Endo n_dom_Immune med_epi_share med_stroma_share med_immune_share 
+     e7_down_ECM_core       7         0                      7            0           0.8             97.4              1.7 
+ e7_down_PCDH_cluster       4         3                      1            0          58.2             32.1              0.7 
+        e7_down_other      21         6                      8            7          23.7             41.9             33.6 
+     CAF_stroma_panel      21         0                     21            0           1.8             95.4              1.8 
+
+================ 4. PATIENT-PAIRED PSEUDOBULK AUDIT (pre-RT) ================ 
+Valid pre-RT (patient x compartment) pseudobulks (>=25 cells): 57 
+
+--- Patient-paired pseudobulk signature comparisons (Other minus Epithelial_Tumour, pre-RT) --- 
+            signature                     comparison n_paired_pts mean_EpiTumour mean_Other mean_diff paired_t paired_p   BH_FDR 
+                E6_UP Fibroblast_CAF_minus_EpiTumour            6         -0.145      1.590     1.736    3.962 1.07e-02 0.017700 
+                E6_UP   Pericyte_SMC_minus_EpiTumour            7         -0.384      1.037     1.421    3.949 7.54e-03 0.013800 
+                E6_UP        Myeloid_minus_EpiTumour            7         -0.030     -1.003    -0.972   -4.154 5.99e-03 0.012400 
+                E6_UP           T_NK_minus_EpiTumour            8         -0.246     -0.663    -0.416   -1.442 1.93e-01 0.216000 
+              E6_DOWN Fibroblast_CAF_minus_EpiTumour            6          1.784      0.095    -1.688   -8.700 3.32e-04 0.001690 
+              E6_DOWN   Pericyte_SMC_minus_EpiTumour            7          1.731     -0.244    -1.975   -8.354 1.60e-04 0.001060 
+              E6_DOWN        Myeloid_minus_EpiTumour            7          1.648      0.183    -1.465   -4.793 3.02e-03 0.007670 
+              E6_DOWN           T_NK_minus_EpiTumour            8          1.666     -0.987    -2.653   -8.514 6.11e-05 0.000851 
+               E6_net Fibroblast_CAF_minus_EpiTumour            6         -1.371      1.063     2.433    6.308 1.47e-03 0.004410 
+               E6_net   Pericyte_SMC_minus_EpiTumour            7         -1.503      0.911     2.413    6.265 7.68e-04 0.003280 
+               E6_net        Myeloid_minus_EpiTumour            7         -1.192     -0.842     0.350    0.994 3.59e-01 0.382000 
+               E6_net           T_NK_minus_EpiTumour            8         -1.359      0.230     1.589    4.490 2.83e-03 0.007470 
+                E7_UP Fibroblast_CAF_minus_EpiTumour            6          1.789     -0.620    -2.409   -9.056 2.75e-04 0.001510 
+                E7_UP   Pericyte_SMC_minus_EpiTumour            7          1.571     -0.415    -1.986   -3.958 7.47e-03 0.013800 
+                E7_UP        Myeloid_minus_EpiTumour            7          1.687     -0.375    -2.062   -6.153 8.44e-04 0.003280 
+                E7_UP           T_NK_minus_EpiTumour            8          1.607      0.804    -0.803   -3.232 1.44e-02 0.022100 
+               E7_net Fibroblast_CAF_minus_EpiTumour            6          1.323     -1.339    -2.662  -11.784 7.74e-05 0.000851 
+               E7_net   Pericyte_SMC_minus_EpiTumour            7          1.191     -0.930    -2.121   -5.782 1.17e-03 0.003990 
+               E7_net        Myeloid_minus_EpiTumour            7          1.207      0.180    -1.027   -4.414 4.50e-03 0.010200 
+               E7_net           T_NK_minus_EpiTumour            8          1.179      1.081    -0.098   -0.432 6.79e-01 0.687000 
+              e7_down Fibroblast_CAF_minus_EpiTumour            6         -0.302      1.497     1.800   10.619 1.28e-04 0.001060 
+              e7_down   Pericyte_SMC_minus_EpiTumour            7         -0.313      1.055     1.368    9.507 7.72e-05 0.000851 
+              e7_down        Myeloid_minus_EpiTumour            7         -0.221     -0.660    -0.439   -3.047 2.26e-02 0.032400 
+              e7_down           T_NK_minus_EpiTumour            8         -0.257     -0.905    -0.648   -3.137 1.65e-02 0.024800 
+     e7_down_ECM_core Fibroblast_CAF_minus_EpiTumour            6         -0.417      1.334     1.750   10.039 1.68e-04 0.001060 
+     e7_down_ECM_core   Pericyte_SMC_minus_EpiTumour            7         -0.479      1.300     1.779   12.807 1.39e-05 0.000851 
+     e7_down_ECM_core        Myeloid_minus_EpiTumour            7         -0.386     -0.900    -0.514   -4.109 6.30e-03 0.012600 
+     e7_down_ECM_core           T_NK_minus_EpiTumour            8         -0.424     -0.824    -0.399   -3.453 1.06e-02 0.017700 
+ e7_down_PCDH_cluster Fibroblast_CAF_minus_EpiTumour            6         -0.366      0.771     1.137    2.712 4.22e-02 0.053600 
+ e7_down_PCDH_cluster   Pericyte_SMC_minus_EpiTumour            7         -0.330      0.381     0.710    2.617 3.97e-02 0.051400 
+ e7_down_PCDH_cluster        Myeloid_minus_EpiTumour            7         -0.276     -0.696    -0.420   -0.803 4.52e-01 0.474000 
+ e7_down_PCDH_cluster           T_NK_minus_EpiTumour            8         -0.208     -1.185    -0.977   -2.322 5.33e-02 0.065100 
+        e7_down_other Fibroblast_CAF_minus_EpiTumour            6          0.286      1.217     0.931    9.924 1.77e-04 0.001060 
+        e7_down_other   Pericyte_SMC_minus_EpiTumour            7          0.424     -0.181    -0.605   -3.052 2.25e-02 0.032400 
+        e7_down_other        Myeloid_minus_EpiTumour            7          0.460      0.556     0.096    0.422 6.87e-01 0.687000 
+        e7_down_other           T_NK_minus_EpiTumour            8          0.419     -0.405    -0.824   -2.250 5.92e-02 0.071000 
+          OnTarget_UP Fibroblast_CAF_minus_EpiTumour            6          1.644      0.407    -1.237   -2.956 3.17e-02 0.043400 
+          OnTarget_UP   Pericyte_SMC_minus_EpiTumour            7          1.558     -0.032    -1.590   -4.511 4.06e-03 0.009660 
+          OnTarget_UP        Myeloid_minus_EpiTumour            7          1.612     -0.197    -1.808   -4.386 4.64e-03 0.010200 
+          OnTarget_UP           T_NK_minus_EpiTumour            8          1.540     -0.398    -1.939   -6.180 4.54e-04 0.002140 
+     CAF_stroma_panel Fibroblast_CAF_minus_EpiTumour            6         -0.593      1.540     2.133   10.322 1.47e-04 0.001060 
+     CAF_stroma_panel   Pericyte_SMC_minus_EpiTumour            7         -0.588      1.237     1.826   10.896 3.54e-05 0.000851 
+     CAF_stroma_panel        Myeloid_minus_EpiTumour            7         -0.637     -0.498     0.138    1.389 2.14e-01 0.232000 
+     CAF_stroma_panel           T_NK_minus_EpiTumour            8         -0.642     -0.957    -0.315   -3.513 9.82e-03 0.017100 
+
+--- Mean pseudobulk signature Z-score across compartments (pre-RT) --- 
+          compartment n_patients rankZ_E6_UP rankZ_E6_DOWN rankZ_E6_net rankZ_E7_UP rankZ_E7_net rankZ_e7_down rankZ_e7_down_ECM_core rankZ_e7_down_PCDH_cluster 
+    Epithelial_Tumour          8       -0.25          1.67        -1.36        1.61         1.18         -0.26                  -0.42                      -0.21 
+ Epithelial_Glandular          1        1.44          0.06         0.98        0.16         0.22         -0.18                  -0.59                       2.07 
+       Fibroblast_CAF          7        1.54          0.05         1.06       -0.71        -1.45          1.58                   1.35                       0.96 
+         Pericyte_SMC          8        1.08         -0.29         0.98       -0.28        -0.84          1.05                   1.30                       0.25 
+          Endothelial          7        0.23          0.27        -0.03       -0.49        -0.70          0.62                   0.68                       1.12 
+              Myeloid          8       -0.99          0.15        -0.81       -0.39         0.16         -0.64                  -0.89                      -0.65 
+                 T_NK          9       -0.58         -0.97         0.27        0.78         1.03         -0.85                  -0.77                      -1.09 
+             B_Plasma          6       -0.88         -0.68        -0.15       -0.45         0.41         -1.09                  -0.83                      -0.40 
+                 Mast          3       -0.69         -0.58        -0.07       -1.20        -0.29         -0.74                  -0.56                       0.17 
+ rankZ_e7_down_other rankZ_OnTarget_UP rankZ_CAF_stroma_panel 
+                0.42              1.54                  -0.64 
+                0.33             -1.33                  -0.76 
+                1.41              0.44                   1.56 
+               -0.15             -0.13                   1.27 
+               -0.22             -0.47                   0.57 
+                0.58             -0.25                  -0.48 
+               -0.42             -0.52                  -0.89 
+               -1.39              0.12                  -0.85 
+               -1.12             -1.29                  -0.73 
+
+================ 5. SINGLE-CELL SCORES & VIRAL TRANSCRIPT CORRELATION ================ 
+
+--- Within-tumour partial correlation (adj. nFeature_RNA): viral transcripts vs signatures --- 
+               stratum viral_gene            signature n_cells n_viral_pos partial_rho partial_p lm_beta_pos     lm_p 
+     CE326_preRT_HPV16   HPV16_E7                E6_UP    6870        2042      0.1483  4.32e-35      0.0036 7.41e-23 
+     CE326_preRT_HPV16   HPV16_E7              E6_DOWN    6870        2042      0.0296  1.40e-02     -0.0042 2.23e-05 
+     CE326_preRT_HPV16   HPV16_E7                E7_UP    6870        2042      0.2197  6.95e-76      0.0205 7.75e-48 
+     CE326_preRT_HPV16   HPV16_E7              e7_down    6870        2042      0.0682  1.53e-08      0.0035 1.21e-01 
+     CE326_preRT_HPV16   HPV16_E7     e7_down_ECM_core    6870        2042     -0.0214  7.55e-02     -0.0052 8.90e-03 
+     CE326_preRT_HPV16   HPV16_E7 e7_down_PCDH_cluster    6870        2042     -0.0113  3.47e-01      0.0000 3.23e-01 
+     CE326_preRT_HPV16   HPV16_E7        e7_down_other    6870        2042      0.0732  1.24e-09      0.0070 3.27e-02 
+     CE326_preRT_HPV16   HPV16_E7          OnTarget_UP    6870        2042     -0.0137  2.55e-01     -0.0121 7.32e-09 
+     CE326_preRT_HPV16   HPV16_E6                E6_UP    6870        1076      0.0838  3.45e-12      0.0029 3.22e-10 
+     CE326_preRT_HPV16   HPV16_E6              E6_DOWN    6870        1076      0.0303  1.20e-02     -0.0022 7.65e-02 
+     CE326_preRT_HPV16   HPV16_E6                E7_UP    6870        1076      0.1275  2.60e-26      0.0148 4.22e-17 
+     CE326_preRT_HPV16   HPV16_E6              e7_down    6870        1076      0.0603  5.65e-07      0.0065 1.85e-02 
+     CE326_preRT_HPV16   HPV16_E6     e7_down_ECM_core    6870        1076     -0.0115  3.41e-01     -0.0032 1.95e-01 
+     CE326_preRT_HPV16   HPV16_E6 e7_down_PCDH_cluster    6870        1076     -0.0088  4.67e-01      0.0000 4.90e-01 
+     CE326_preRT_HPV16   HPV16_E6        e7_down_other    6870        1076      0.0633  1.53e-07      0.0110 6.85e-03 
+     CE326_preRT_HPV16   HPV16_E6          OnTarget_UP    6870        1076     -0.0187  1.21e-01     -0.0122 2.67e-06 
+     CE323_preRT_HPV18   HPV18_E7                E6_UP    3826        1164      0.0343  3.39e-02      0.0002 6.71e-01 
+     CE323_preRT_HPV18   HPV18_E7              E6_DOWN    3826        1164     -0.0337  3.73e-02     -0.0115 2.48e-14 
+     CE323_preRT_HPV18   HPV18_E7                E7_UP    3826        1164      0.0193  2.33e-01      0.0022 1.72e-01 
+     CE323_preRT_HPV18   HPV18_E7              e7_down    3826        1164      0.0490  2.43e-03     -0.0071 7.54e-02 
+     CE323_preRT_HPV18   HPV18_E7     e7_down_ECM_core    3826        1164     -0.0122  4.52e-01     -0.0127 7.24e-03 
+     CE323_preRT_HPV18   HPV18_E7 e7_down_PCDH_cluster    3826        1164      0.0295  6.82e-02      0.0005 3.73e-01 
+     CE323_preRT_HPV18   HPV18_E7        e7_down_other    3826        1164      0.0549  6.86e-04     -0.0067 2.28e-01 
+     CE323_preRT_HPV18   HPV18_E7          OnTarget_UP    3826        1164      0.0430  7.78e-03     -0.0012 6.49e-01 
+     CE323_preRT_HPV18   HPV18_E6                E6_UP    3826        2073      0.0801  6.98e-07      0.0006 2.56e-01 
+     CE323_preRT_HPV18   HPV18_E6              E6_DOWN    3826        2073     -0.0184  2.55e-01     -0.0100 2.82e-11 
+     CE323_preRT_HPV18   HPV18_E6                E7_UP    3826        2073      0.0582  3.17e-04      0.0027 9.07e-02 
+     CE323_preRT_HPV18   HPV18_E6              e7_down    3826        2073      0.0662  4.14e-05     -0.0083 3.79e-02 
+     CE323_preRT_HPV18   HPV18_E6     e7_down_ECM_core    3826        2073     -0.0047  7.73e-01     -0.0080 9.15e-02 
+     CE323_preRT_HPV18   HPV18_E6 e7_down_PCDH_cluster    3826        2073      0.0219  1.76e-01      0.0010 8.68e-02 
+     CE323_preRT_HPV18   HPV18_E6        e7_down_other    3826        2073      0.0735  5.33e-06     -0.0102 6.62e-02 
+     CE323_preRT_HPV18   HPV18_E6          OnTarget_UP    3826        2073      0.0522  1.23e-03     -0.0015 5.73e-01 
+ CE325_330_preRT_HPV45      HPV45                E6_UP    8847        7012      0.2412 2.88e-117      0.0047 3.71e-36 
+ CE325_330_preRT_HPV45      HPV45              E6_DOWN    8847        7012     -0.1921  2.53e-74     -0.0153 5.42e-30 
+ CE325_330_preRT_HPV45      HPV45                E7_UP    8847        7012      0.2086  1.32e-87      0.0178 8.72e-54 
+ CE325_330_preRT_HPV45      HPV45              e7_down    8847        7012      0.3099 3.63e-196      0.0302 1.38e-25 
+ CE325_330_preRT_HPV45      HPV45     e7_down_ECM_core    8847        7012      0.1837  5.84e-68      0.0211 5.14e-10 
+ CE325_330_preRT_HPV45      HPV45 e7_down_PCDH_cluster    8847        7012     -0.0007  9.48e-01     -0.0002 6.39e-01 
+ CE325_330_preRT_HPV45      HPV45        e7_down_other    8847        7012      0.2920 1.92e-173      0.0391 7.08e-23 
+ CE325_330_preRT_HPV45      HPV45          OnTarget_UP    8847        7012      0.1663  7.07e-56      0.0016 4.18e-01 
+
+================ 6. LONGITUDINAL RT SHIFT (4 PAIRED PATIENTS) ================ 
+
+--- Longitudinal cell-type composition during chemoradiation (4 paired patients) --- 
+ caseID  time n_cells pct_EpiTumour pct_Fibro_Mural pct_Myeloid pct_T_NK 
+  CE322 preRT    2880          14.6            14.8         0.8     60.7 
+  CE322 onRT1     150           2.7            31.3         2.0     52.0 
+  CE322 onRT2     334          17.4            10.5        32.6     33.5 
+  CE323 preRT    4635          82.5             1.9         5.2      9.1 
+  CE323 onRT1    1591          85.7             0.3         8.7      4.3 
+  CE323 onRT2    7111          75.5             2.7         4.7     11.1 
+  CE326 preRT    7532          91.2             1.3         1.2      5.4 
+  CE326 onRT1    6210          12.4             0.4        80.3      6.1 
+  CE326 onRT2    9253           1.6            13.9        64.1     14.2 
+  CE331 preRT    2752          11.0             3.1        25.6     50.4 
+  CE331 onRT1    3392          15.9             4.3        54.6     14.0 
+  CE331 onRT2    1868           3.2             6.4        44.7     41.1 
+
+--- Within-tumour cell-intrinsic signature trajectories during chemoradiation --- 
+ caseID  time n_tum_cells E6_UP E7_UP e7_down_ECM_core e7_down_other OnTarget_UP HPV16_E7 HPV18_E7 
+  CE322 preRT         420 0.031 0.054            0.025         0.351       0.145    0.011    0.000 
+  CE322 onRT1           4    NA    NA               NA            NA          NA       NA       NA 
+  CE322 onRT2          58 0.057 0.051            0.178         0.643       0.467    0.000    0.000 
+  CE323 preRT        3826 0.067 0.125            0.098         0.560       0.202    0.000    0.218 
+  CE323 onRT1        1363 0.067 0.100            0.132         0.457       0.188    0.000    0.218 
+  CE323 onRT2        5366 0.079 0.131            0.226         0.490       0.239    0.000    0.342 
+  CE326 preRT        6870 0.054 0.110            0.023         0.547       0.232    0.357    0.000 
+  CE326 onRT1         770 0.044 0.049            0.031         0.565       0.318    0.021    0.000 
+  CE326 onRT2         152 0.032 0.034            0.073         0.455       0.265    0.000    0.000 
+  CE331 preRT         302 0.071 0.107            0.171         0.470       0.178    0.000    0.179 
+  CE331 onRT1         538 0.056 0.082            0.141         0.360       0.139    0.000    0.150 
+  CE331 onRT2          59 0.031 0.035            0.186         0.243       0.099    0.000    0.000 
+
+Done! All scRNA audit results written to: D:/medical virology/HPV-transcriptomics/hpv-reanalysis/results/09_scrna 

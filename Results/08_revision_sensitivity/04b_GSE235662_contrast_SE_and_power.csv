@@ -1,0 +1,5 @@
+"contrast","df_total_median","median_SE_logFC","IQR_SE_logFC","median_95CI_halfwidth","MDE80_nominal_p05_logFC","MDE80_genomewide_1e4_logFC"
+"C1_E6_vs_pLXSN",13.3,0.189,"0.117-0.327",0.408,0.573,1.201
+"C2_E7_vs_pLXSN",13.3,0.19,"0.118-0.328",0.41,0.576,1.207
+"C4_synergy",13.3,0.265,"0.165-0.457",0.572,0.803,1.682
+"C5_E6E7_vs_pLXSN",13.3,0.189,"0.117-0.326",0.407,0.571,1.196

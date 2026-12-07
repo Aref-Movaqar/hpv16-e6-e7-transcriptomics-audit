@@ -1,0 +1,4 @@
+"analysis","n_patients","events","observed_z","n_draws_valid","null_mean","null_sd","n_more_extreme","mc_empirical_p"
+"CESC_OS_E7_base4_stage",288,68,-3.4294,10000,0.0843,0.9377,1,2e-04
+"CESC_OS_E7_irradiated",162,48,-3.9811,10000,0.1189,0.8947,0,9.999e-05
+"CESC_OS_e7down_all",288,68,-3.2272,10000,-0.2346,1.3305,135,0.0136

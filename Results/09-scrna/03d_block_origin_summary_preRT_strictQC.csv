@@ -1,0 +1,5 @@
+"block","n_genes","n_dom_Epi","n_dom_EpiTumour","n_dom_StromaVasc","n_dom_Immune","med_epi_share","med_stroma_share","med_immune_share"
+"e7_down_ECM_core",7,0,0,7,0,0.6,97.6,1.7
+"e7_down_PCDH_cluster",4,3,0,1,0,58.8,31.4,0.4
+"e7_down_other",21,6,1,8,7,24.5,42.3,32.4
+"CAF_stroma_panel",21,0,0,21,0,1.8,95.5,1.7

@@ -1,0 +1,4 @@
+"dataset","collection","camera_preset_sig","fry_sig","fry_mixed_sig"
+"GSE308563_OnTarget","HALLMARK",18,7,8
+"GSE308563_OnTarget","REACTOME",368,54,64
+"GSE308563_OnTarget","POOLED",386,61,72
