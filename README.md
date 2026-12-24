@@ -1,4 +1,4 @@
-# Separable *in vitro*, Confounded in Bulk: A Multi-Layer Transcriptomic Audit of HPV16 E6 and E7
+# In vitro HPV16 E6 and E7 signatures are not inherently tumour-cell-specific readouts of viral activity in bulk tumours
 
 [![R](https://img.shields.io/badge/R-4.4.1-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
